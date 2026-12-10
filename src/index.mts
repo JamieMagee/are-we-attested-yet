@@ -30,13 +30,19 @@ interface AttestationResult {
   repositoryUrl: string;
 }
 
+// ecosyste.ms rejects default HTTP client user-agents with HTTP 429.
+const USER_AGENT =
+  "are-we-attested-yet (+https://github.com/JamieMagee/are-we-attested-yet)";
+
 async function fetchWithRetry(
   url: string,
   retries: number = 3,
   baseDelay: number = 1000,
 ): Promise<Response> {
   for (let attempt = 1; attempt <= retries; attempt++) {
-    const response = await fetch(url);
+    const response = await fetch(url, {
+      headers: { "User-Agent": USER_AGENT },
+    });
     if (response.ok) {
       return response;
     }
