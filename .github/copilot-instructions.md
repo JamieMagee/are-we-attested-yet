@@ -34,7 +34,7 @@ pnpm run format
 ## TypeScript Configuration
 
 - Uses Node's native TypeScript execution (`.mts` extension)
-- Requires **Node 22+** and **pnpm 10+**
+- Requires **Node 26+** and **pnpm 12+**
 - Strict TypeScript config via `@tsconfig/strictest`
 - No build step needed - Node runs TypeScript directly
 
