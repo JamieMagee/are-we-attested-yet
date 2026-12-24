@@ -17,6 +17,6 @@
     "@tsconfig/node26": "26.0.2",
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "26.6.12",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
